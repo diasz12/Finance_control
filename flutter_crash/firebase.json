@@ -1,0 +1,53 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "crash-f0ec4",
+          "appId": "1:903501491032:android:ba274d2155cd8f9371d32d",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "crash-f0ec4",
+          "configurations": {
+            "android": "1:903501491032:android:ba274d2155cd8f9371d32d",
+            "ios": "1:903501491032:ios:1321e862a9c0e69071d32d",
+            "macos": "1:903501491032:ios:1321e862a9c0e69071d32d",
+            "web": "1:903501491032:web:b85704e1c1f61f4a71d32d",
+            "windows": "1:903501491032:web:929780421ec93e2071d32d"
+          }
+        }
+      }
+    }
+  },
+  "test": {
+    "android": {
+      "testApk": "build/app/outputs/apk/androidTest/debug/app-debug-androidTest.apk",
+      "testTargets": [
+        "class com.example.flutter_crash.MainActivityTest"
+      ],
+      "device": [
+        {
+          "model": "redfin",
+          "version": "30",
+          "locale": "en",
+          "orientation": "portrait"
+        },
+        {
+          "model": "bramble",
+          "version": "30",
+          "locale": "en",
+          "orientation": "portrait"
+        }
+      ],
+      "directoriesToPull": [
+        "/sdcard/screenshots"
+      ],
+      "environmentVariables": {
+        "clearPackageData": "true"
+      }
+    }
+  }
+}

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_crash/screens/finance_control_page.dart';
 import 'package:flutter_crash/screens/investments_page.dart';
+import 'package:flutter_crash/screens/bills_page.dart';
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
@@ -67,6 +68,31 @@ class HomePage extends StatelessWidget {
                             PageRouteBuilder(
                               pageBuilder: (context, animation, secondaryAnimation) =>
                                   const InvestmentsPage(),
+                              transitionsBuilder: (context, animation, secondaryAnimation, child) {
+                                return SlideTransition(
+                                  position: Tween<Offset>(
+                                    begin: const Offset(1.0, 0.0),
+                                    end: Offset.zero,
+                                  ).animate(animation),
+                                  child: child,
+                                );
+                              },
+                            ),
+                          );
+                        },
+                      ),
+                      const SizedBox(height: 20),
+                      _buildActionButton(
+                        context,
+                        icon: Icons.receipt_long,
+                        title: 'Contas a Pagar',
+                        subtitle: 'Gerencie suas contas e vencimentos',
+                        onTap: () {
+                          Navigator.push(
+                            context,
+                            PageRouteBuilder(
+                              pageBuilder: (context, animation, secondaryAnimation) =>
+                                  const BillsPage(),
                               transitionsBuilder: (context, animation, secondaryAnimation, child) {
                                 return SlideTransition(
                                   position: Tween<Offset>(

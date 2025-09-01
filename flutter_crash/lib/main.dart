@@ -4,7 +4,6 @@ import 'package:firebase_crashlytics/firebase_crashlytics.dart';
 import 'package:flutter/foundation.dart' show kIsWeb;
 import 'services/finance_service.dart';
 import 'services/investment_service.dart';
-import 'firebase_options.dart';
 import 'app.dart';
 
 void main() async {

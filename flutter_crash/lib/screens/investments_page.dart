@@ -186,7 +186,7 @@ class _InvestmentsPageState extends State<InvestmentsPage> {
           ),
           const SizedBox(height: 12),
           DropdownButtonFormField<String>(
-            value: _selectedCategoryId,
+            initialValue: _selectedCategoryId,
             items: [
               for (final c in categories)
                 DropdownMenuItem(
@@ -304,10 +304,9 @@ class _InvestmentsPageState extends State<InvestmentsPage> {
               const Icon(Icons.summarize, size: 20),
               const SizedBox(width: 8),
               Text(
-                'Total investido: R\$ ' +
-                    _service.investments
+                'Total investido: R\$ ${_service.investments
                         .fold<double>(0, (sum, i) => sum + i.amount)
-                        .toStringAsFixed(2),
+                        .toStringAsFixed(2)}',
                 style: const TextStyle(fontWeight: FontWeight.w600),
               ),
             ],
@@ -447,7 +446,7 @@ class _InvestmentsPageState extends State<InvestmentsPage> {
                 ),
                 const SizedBox(height: 12),
                 DropdownButtonFormField<String>(
-                  value: selectedIcon,
+                  initialValue: selectedIcon,
                   items: const [
                     DropdownMenuItem(value: 'savings', child: Text('Renda Fixa')),
                     DropdownMenuItem(value: 'stacked_line_chart', child: Text('Ações')),
@@ -462,7 +461,7 @@ class _InvestmentsPageState extends State<InvestmentsPage> {
                 ),
                 const SizedBox(height: 12),
                 DropdownButtonFormField<int>(
-                  value: selectedColor,
+                  initialValue: selectedColor,
                   items: const [
                     DropdownMenuItem(value: 0xFF4CAF50, child: Text('Verde')),
                     DropdownMenuItem(value: 0xFF2196F3, child: Text('Azul')),

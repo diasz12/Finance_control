@@ -168,7 +168,7 @@ class CategorySelector extends StatelessWidget {
                   ),
                   const SizedBox(height: 12),
                   DropdownButtonFormField<String>(
-                    value: selectedIcon,
+                    initialValue: selectedIcon,
                     items: const [
                       DropdownMenuItem(value: 'restaurant', child: Text('Alimentação')),
                       DropdownMenuItem(value: 'directions_car', child: Text('Transporte')),
@@ -185,7 +185,7 @@ class CategorySelector extends StatelessWidget {
                   ),
                   const SizedBox(height: 12),
                   DropdownButtonFormField<int>(
-                    value: selectedColor,
+                    initialValue: selectedColor,
                     items: const [
                       DropdownMenuItem(value: 0xFFFF9800, child: Text('Laranja')),
                       DropdownMenuItem(value: 0xFF2196F3, child: Text('Azul')),
